@@ -13,3 +13,7 @@ _NOTE: There are some other declared functionality which doesn't work correctly 
 * _Change orientation_
 * _Change display fields like: Units, Comment, Price_
 * _Add from my list_
+
+
+![](https://gyazo.com/eb5c5741b6a9a16c692170a41a49c858.png | width=100)
+
