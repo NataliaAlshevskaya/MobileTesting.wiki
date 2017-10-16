@@ -1,4 +1,3 @@
-# Overview for tested Application.
 ShoppingList application is one to help smartphone owner keep notes of things to buy. 
 - User can create separate shopping lists with exclusive names. 
 - For each product user has an option to fill price, items amount, category (from drop-down list) and add comment.
@@ -13,8 +12,3 @@ _NOTE: There are some other declared functionality which doesn't work correctly 
 * _Change font size_
 * _Change orientation_
 * _Change display fields like: Units, Comment, Price_
-
-
-# Test framework
-
-# Test Plan
