@@ -14,6 +14,6 @@ _NOTE: There are some other declared functionality which doesn't work correctly 
 * _Change display fields like: Units, Comment, Price_
 * _Add from my list_
 
-
+[[images/8.png]]
 
 
