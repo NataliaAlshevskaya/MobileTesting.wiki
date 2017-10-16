@@ -15,5 +15,5 @@ _NOTE: There are some other declared functionality which doesn't work correctly 
 * _Add from my list_
 
 
-![](https://gyazo.com/eb5c5741b6a9a16c692170a41a49c858.png | width=100)
+[[images/1.png]][[images/2.png]][[images/3.png]][[images/4.png]][[images/5.png]][[images/6.png]][[images/7.png]][[images/8.png]]
 
