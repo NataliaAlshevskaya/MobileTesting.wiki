@@ -4,6 +4,7 @@ ShoppingList application is one to help smartphone owner keep notes of things to
 - For each product user has an option to fill price, items amount, category (from drop-down list) and add comment.
 - In each shopping list total amount of spend money calculated automatically. 
 - User can change currency, sort list, add category, change color for category, change application skin.
+- User can fill list names and product names using internal Android Speak Now.
 
 
 _NOTE: There are some other declared functionality which doesn't work correctly or doesn't work at all. There are like:_
