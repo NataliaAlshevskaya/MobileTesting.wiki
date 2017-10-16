@@ -7,11 +7,11 @@ ShoppingList application is one to help smartphone owner keep notes of things to
 
 
 _NOTE: There are some other declared functionality which doesn't work correctly or doesn't work at all. There are like:_
-_Set reminder_
-_Add own currency_
-_Change font size_
-_Change orientation_
-_Change display fields like: Units, Comment, Price_
+* _Set reminder_
+* _Add own currency_
+* _Change font size_
+* _Change orientation_
+* _Change display fields like: Units, Comment, Price_
 
 
 # Test framework
