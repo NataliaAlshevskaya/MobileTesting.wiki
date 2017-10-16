@@ -1,0 +1,19 @@
+# Overview for tested Application.
+ShoppingList application is one to help smartphone owner keep notes of things to buy. 
+- User can create separate shopping lists with exclusive names. 
+- For each product user has an option to fill price, items amount, category (from drop-down list) and add comment.
+- In each shopping list total amount of spend money calculated automatically. 
+- User can change currency, sort list, add category, change color for category, change application skin.
+
+
+_NOTE: There are some other declared functionality which doesn't work correctly or doesn't work at all. There are like:_
+_Set reminder_
+_Add own currency_
+_Change font size_
+_Change orientation_
+_Change display fields like: Units, Comment, Price_
+
+
+# Test framework
+
+# Test Plan
