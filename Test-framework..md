@@ -7,6 +7,8 @@ For testing this application was used next tools:
 * Android Studio Emulator 2.3.3. (Nexus 5X API 25, Nexus 4 API 22)
 * IntelliJ IDEA CE 2017.2.5.
 
+[[images/test_framework.png]]
+
 **TestNG** is a testing framework inspired from JUnit and NUnit but introducing some new functionalities that make it more powerful and easier to use, such as:
 * Annotations.
 * Run your tests in arbitrarily big thread pools with various policies available (all methods in their own thread, one thread per test class, etc...).
