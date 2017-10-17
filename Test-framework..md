@@ -7,7 +7,7 @@ For testing this application was used next tools:
 * Android Studio Emulator 2.3.3. (Nexus 5X API 25, Nexus 4 API 22)
 * IntelliJ IDEA CE 2017.2.5.
 
-TestNG is a testing framework inspired from JUnit and NUnit but introducing some new functionalities that make it more powerful and easier to use, such as:
+**TestNG** is a testing framework inspired from JUnit and NUnit but introducing some new functionalities that make it more powerful and easier to use, such as:
 * Annotations.
 * Run your tests in arbitrarily big thread pools with various policies available (all methods in their own thread, one thread per test class, etc...).
 * Test that your code is multithread safe.
@@ -21,3 +21,7 @@ TestNG is a testing framework inspired from JUnit and NUnit but introducing some
 * Dependent methods for application server testing.
 
 TestNG is designed to cover all categories of tests:  unit, functional, end-to-end, integration, etc...
+
+**Appium** is an open-source tool for automating native, mobile web, and hybrid applications on iOS and Android platforms. Native apps are those written using the iOS, Android, or Windows SDKs. Mobile web apps are web apps accessed using a mobile browser (Appium supports Safari on iOS and Chrome or the built-in ‘Browser’ app on Android). Hybrid apps have a wrapper around a “webview” – a native control that enables interaction with web content. Projects like Phonegap, make it easy to build apps using web technologies that are then bundled into a native wrapper, creating a hybrid app.
+
+Importantly, Appium is “cross-platform”: it allows you to write tests against multiple platforms (iOS, Android, Windows), using the same API. This enables code reuse between iOS, Android, and Windows testsuites.
