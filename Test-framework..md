@@ -29,3 +29,5 @@ TestNG is designed to cover all categories of tests:  unit, functional, end-to-e
 Importantly, Appium is “cross-platform”: it allows you to write tests against multiple platforms (iOS, Android, Windows), using the same API. This enables code reuse between iOS, Android, and Windows testsuites.
 
 **Allure Framework** is a flexible lightweight multi-language test report tool that not only shows a very concise representation of what have been tested in a neat web report form, but allows everyone participating in the development process to extract maximum of useful information from everyday execution of tests.
+
+![](https://raw.githubusercontent.com/allure-framework/allure2/master/.github/readme-img.png)
